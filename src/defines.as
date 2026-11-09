@@ -24,7 +24,7 @@
         public static var USE_EXTERNAL_SERVER:Boolean;
         public static var STATIC_FILES_URL:String;
 
-        public static var VERSION_NR:String = "7a04f21d15588b605c4ee4cc194b6a4a61b124eb";
+        public static var VERSION_NR:String = "188277382da56dd7d41bcd4762f2d1cd32d4841d";
         public static const VERSION_DATE:String = "20210614-1406";
         public static const VERSION_INFO:String = "v9361-Release_lugia_air [Date: 20210614-1406]";
         public static const MIN_DB_VERSION:String = "85";

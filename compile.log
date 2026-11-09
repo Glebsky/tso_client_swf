@@ -1,0 +1,1137 @@
+Loading configuration file C:\OSPanel\home\tso_client_swf\compiler-config.xml
+Loading configuration file C:\OSPanel\home\tso_client_swf\linker-config.xml
+sun.awt.image.ImageFormatException: Unsupported color conversion request
+	at java.desktop/sun.awt.image.JPEGImageDecoder.readImage(Native Method)
+	at java.desktop/sun.awt.image.JPEGImageDecoder.produceImage(Unknown Source)
+	at java.desktop/sun.awt.image.InputStreamImageSource.doFetch(Unknown Source)
+	at java.desktop/sun.awt.image.ImageFetcher.fetchloop(Unknown Source)
+	at java.desktop/sun.awt.image.ImageFetcher.run(Unknown Source)
+sun.awt.image.ImageFormatException: Unsupported color conversion request
+	at java.desktop/sun.awt.image.JPEGImageDecoder.readImage(Native Method)
+	at java.desktop/sun.awt.image.JPEGImageDecoder.produceImage(Unknown Source)
+	at java.desktop/sun.awt.image.InputStreamImageSource.doFetch(Unknown Source)
+	at java.desktop/sun.awt.image.ImageFetcher.fetchloop(Unknown Source)
+	at java.desktop/sun.awt.image.ImageFetcher.run(Unknown Source)
+sun.awt.image.ImageFormatException: Unsupported color conversion request
+	at java.desktop/sun.awt.image.JPEGImageDecoder.readImage(Native Method)
+	at java.desktop/sun.awt.image.JPEGImageDecoder.produceImage(Unknown Source)
+	at java.desktop/sun.awt.image.InputStreamImageSource.doFetch(Unknown Source)
+	at java.desktop/sun.awt.image.ImageFetcher.fetchloop(Unknown Source)
+	at java.desktop/sun.awt.image.ImageFetcher.run(Unknown Source)
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ToolTips\SkillListTip.mxml(108): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Canvas id="headerBox" y="5" percentWidth="100" height="49"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\ToolboxItemRenderer.mxml(135): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Canvas id="background" width="65" height="58" left="0" top="0" backgroundSize="100%"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\Combat3BossToolTipRenderer.mxml(202): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Canvas id="background" width="52" height="65"  top="1" horizontalCenter="0" backgroundImage="{gAssetManager.GetClass('FrameEnemy')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\BuildQueueItemRenderer.mxml(304): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnUp" width="25" height="23" upSkin="{gAssetManager.GetClass('ArrowUp')}" downSkin="{gAssetManager.GetClass('ArrowUpHighlight')}" overSkin="{gAssetManager.GetClass('ArrowUpHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowUpDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\BuildQueueItemRenderer.mxml(304): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnUp" width="25" height="23" upSkin="{gAssetManager.GetClass('ArrowUp')}" downSkin="{gAssetManager.GetClass('ArrowUpHighlight')}" overSkin="{gAssetManager.GetClass('ArrowUpHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowUpDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\BuildQueueItemRenderer.mxml(304): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnUp" width="25" height="23" upSkin="{gAssetManager.GetClass('ArrowUp')}" downSkin="{gAssetManager.GetClass('ArrowUpHighlight')}" overSkin="{gAssetManager.GetClass('ArrowUpHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowUpDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\BuildQueueItemRenderer.mxml(304): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnUp" width="25" height="23" upSkin="{gAssetManager.GetClass('ArrowUp')}" downSkin="{gAssetManager.GetClass('ArrowUpHighlight')}" overSkin="{gAssetManager.GetClass('ArrowUpHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowUpDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\BuildQueueItemRenderer.mxml(305): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnDown" width="25" height="23" upSkin="{gAssetManager.GetClass('ArrowDown')}" downSkin="{gAssetManager.GetClass('ArrowDownHighlight')}" overSkin="{gAssetManager.GetClass('ArrowDownHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowDownDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\BuildQueueItemRenderer.mxml(305): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnDown" width="25" height="23" upSkin="{gAssetManager.GetClass('ArrowDown')}" downSkin="{gAssetManager.GetClass('ArrowDownHighlight')}" overSkin="{gAssetManager.GetClass('ArrowDownHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowDownDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\BuildQueueItemRenderer.mxml(305): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnDown" width="25" height="23" upSkin="{gAssetManager.GetClass('ArrowDown')}" downSkin="{gAssetManager.GetClass('ArrowDownHighlight')}" overSkin="{gAssetManager.GetClass('ArrowDownHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowDownDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\BuildQueueItemRenderer.mxml(305): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnDown" width="25" height="23" upSkin="{gAssetManager.GetClass('ArrowDown')}" downSkin="{gAssetManager.GetClass('ArrowDownHighlight')}" overSkin="{gAssetManager.GetClass('ArrowDownHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowDownDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\BuildQueueItemRenderer.mxml(307): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="btnRemove" width="25" height="23" upSkin="{gAssetManager.GetClass('Close')}" downSkin="{gAssetManager.GetClass('CloseHighlight')}" overSkin="{gAssetManager.GetClass('CloseHighlight')}" disabledSkin="{gAssetManager.GetClass('CloseDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\BuildQueueItemRenderer.mxml(307): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="btnRemove" width="25" height="23" upSkin="{gAssetManager.GetClass('Close')}" downSkin="{gAssetManager.GetClass('CloseHighlight')}" overSkin="{gAssetManager.GetClass('CloseHighlight')}" disabledSkin="{gAssetManager.GetClass('CloseDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\BuildQueueItemRenderer.mxml(307): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="btnRemove" width="25" height="23" upSkin="{gAssetManager.GetClass('Close')}" downSkin="{gAssetManager.GetClass('CloseHighlight')}" overSkin="{gAssetManager.GetClass('CloseHighlight')}" disabledSkin="{gAssetManager.GetClass('CloseDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\BuildQueueItemRenderer.mxml(307): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="btnRemove" width="25" height="23" upSkin="{gAssetManager.GetClass('Close')}" downSkin="{gAssetManager.GetClass('CloseHighlight')}" overSkin="{gAssetManager.GetClass('CloseHighlight')}" disabledSkin="{gAssetManager.GetClass('CloseDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\BuildQueueItemRenderer.mxml(308): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="btnInstant" toolTip="BuildInstant" width="25" height="23" upSkin="{gAssetManager.GetClass('HalfTime')}" downSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" overSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" disabledSkin="{gAssetManager.GetClass('HalfTimeDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\BuildQueueItemRenderer.mxml(308): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="btnInstant" toolTip="BuildInstant" width="25" height="23" upSkin="{gAssetManager.GetClass('HalfTime')}" downSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" overSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" disabledSkin="{gAssetManager.GetClass('HalfTimeDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\BuildQueueItemRenderer.mxml(308): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="btnInstant" toolTip="BuildInstant" width="25" height="23" upSkin="{gAssetManager.GetClass('HalfTime')}" downSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" overSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" disabledSkin="{gAssetManager.GetClass('HalfTimeDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\BuildQueueItemRenderer.mxml(308): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="btnInstant" toolTip="BuildInstant" width="25" height="23" upSkin="{gAssetManager.GetClass('HalfTime')}" downSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" overSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" disabledSkin="{gAssetManager.GetClass('HalfTimeDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\achievement\detail\AchievementDetailViewComponent.mxml(166): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Canvas id="fbPostButton" width="27" height="21" visible="false" textAlign="center" right="35" bottom="15" backgroundImage="{gAssetManager.GetClass('IconMailTypeFriend')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\achievement\detail\AchievementDetailViewComponent.mxml(168): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Canvas id="pointsCanvas" width="60" height="64" backgroundImage="{gAssetManager.GetClass('AchievementCategoryRing')}"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\achievement\detail\AchievementDetailViewComponent.mxml(172): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Canvas id="triggerContainer" horizontalScrollPolicy="off" verticalScrollPolicy="off" top="74" left="15" backgroundSize="100%" backgroundImage="{gAssetManager.GetClass('QuestItemBg')}">
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\achievement\detail\DetailHeaderCategoryViewComponent.mxml(78): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Canvas id="background" percentHeight="100" backgroundSize="100%" backgroundImage="{gAssetManager.GetClass('AchievementDetailHeaderCategoryBackground')}">
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\achievement\detail\DetailHeaderCategoryViewComponent.mxml(80): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Canvas id="progressBarCanvas" height="15" top="30" left="20" right="57" backgroundSize="100%" backgroundImage="{gAssetManager.GetClass('AchievementCategoryHeaderProgressBackground')}">
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\achievement\detail\DetailHeaderCategoryViewComponent.mxml(81): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Canvas id="progressBar" left="2" top="2" right="2" bottom="2" backgroundSize="100%" backgroundImage="{gAssetManager.GetClass('AchievementCategoryHeaderProgressBar')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\achievement\detail\SubcategoryDetailViewComponent.mxml(74): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Canvas id="progressBarCanvas" width="180" height="12" left="13" backgroundSize="100%" backgroundImage="{gAssetManager.GetClass('AchievementCategoryProgressBackground')}">
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\achievement\detail\SubcategoryDetailViewComponent.mxml(75): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Canvas id="progressBar" left="2" top="2" right="2" bottom="2" backgroundSize="100%" backgroundImage="{gAssetManager.GetClass('AchievementCategoryProgressBar')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\achievement\detail\SubcategoryDetailViewComponent.mxml(81): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Canvas id="pointsCanvas" width="60" height="64" backgroundImage="{gAssetManager.GetClass('AchievementCategoryRing')}"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\achievement\detail\TriggerProgressViewComponent.mxml(20): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Canvas id="progressBarCanvas" height="12" top="25" left="10" right="70" backgroundImage="{gAssetManager.GetClass('AchievementTriggerProgressBackgroundProgressBar')}">
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\achievement\detail\TriggerProgressViewComponent.mxml(21): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Canvas id="progressBar" top="2" left="9" right="10" bottom="3" backgroundImage="{gAssetManager.GetClass('AchievementTriggerProgressBar')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\achievement\list\AchievementCategoryListViewComponent.mxml(18): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Canvas id="details" clipContent="false" top="0" left="1" right="3" bottom="0" backgroundSize="100%" backgroundImage="{gAssetManager.GetClass('AchievementListBg')}">
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ZoneBuffListItemRenderer.mxml(167): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <gui:StandardButton id="btnItemClose" width="68" height="30"  right="7" top="18" icon="{gAssetManager.GetClass('ButtonIconAbort')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\HelpListGroupItemRenderer.mxml(267): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Canvas id="details" top="26" left="1" right="3" bottom="0" backgroundSize="100%" backgroundImage="{gAssetManager.GetClass('QuestItemBg')}">
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\CollectionProductionOverlay.mxml(233): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Button id="btnInstantFinish" enabled="true" toolTip="InstantFinishProduction" width="25" height="23"  right="15" bottom="2" upSkin="{gAssetManager.GetClass('HalfTime')}" downSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" overSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" disabledSkin="{gAssetManager.GetClass('HalfTimeDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\CollectionProductionOverlay.mxml(233): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Button id="btnInstantFinish" enabled="true" toolTip="InstantFinishProduction" width="25" height="23"  right="15" bottom="2" upSkin="{gAssetManager.GetClass('HalfTime')}" downSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" overSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" disabledSkin="{gAssetManager.GetClass('HalfTimeDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\CollectionProductionOverlay.mxml(233): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Button id="btnInstantFinish" enabled="true" toolTip="InstantFinishProduction" width="25" height="23"  right="15" bottom="2" upSkin="{gAssetManager.GetClass('HalfTime')}" downSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" overSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" disabledSkin="{gAssetManager.GetClass('HalfTimeDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\CollectionProductionOverlay.mxml(233): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Button id="btnInstantFinish" enabled="true" toolTip="InstantFinishProduction" width="25" height="23"  right="15" bottom="2" upSkin="{gAssetManager.GetClass('HalfTime')}" downSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" overSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" disabledSkin="{gAssetManager.GetClass('HalfTimeDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\OrderItemRenderer.mxml(230): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Canvas id="background" percentWidth="100" percentHeight="100" backgroundSize="100%" backgroundImage="{gAssetManager.GetClass('QueueBackground')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\OrderItemRenderer.mxml(236): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Button id="btnInstantFinish" enabled="true" toolTip="InstantFinishProduction" width="25" height="23" right="15" bottom="5" upSkin="{gAssetManager.GetClass('HalfTime')}" downSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" overSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" disabledSkin="{gAssetManager.GetClass('HalfTimeDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\OrderItemRenderer.mxml(236): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Button id="btnInstantFinish" enabled="true" toolTip="InstantFinishProduction" width="25" height="23" right="15" bottom="5" upSkin="{gAssetManager.GetClass('HalfTime')}" downSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" overSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" disabledSkin="{gAssetManager.GetClass('HalfTimeDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\OrderItemRenderer.mxml(236): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Button id="btnInstantFinish" enabled="true" toolTip="InstantFinishProduction" width="25" height="23" right="15" bottom="5" upSkin="{gAssetManager.GetClass('HalfTime')}" downSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" overSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" disabledSkin="{gAssetManager.GetClass('HalfTimeDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\OrderItemRenderer.mxml(236): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Button id="btnInstantFinish" enabled="true" toolTip="InstantFinishProduction" width="25" height="23" right="15" bottom="5" upSkin="{gAssetManager.GetClass('HalfTime')}" downSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" overSkin="{gAssetManager.GetClass('HalfTimeHighlight')}" disabledSkin="{gAssetManager.GetClass('HalfTimeDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\OrderItemRenderer.mxml(238): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnUp" width="25" height="23" toolTip="ProductionMoveUp" upSkin="{gAssetManager.GetClass('ArrowUp')}" downSkin="{gAssetManager.GetClass('ArrowUpHighlight')}" overSkin="{gAssetManager.GetClass('ArrowUpHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowUpDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\OrderItemRenderer.mxml(238): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnUp" width="25" height="23" toolTip="ProductionMoveUp" upSkin="{gAssetManager.GetClass('ArrowUp')}" downSkin="{gAssetManager.GetClass('ArrowUpHighlight')}" overSkin="{gAssetManager.GetClass('ArrowUpHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowUpDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\OrderItemRenderer.mxml(238): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnUp" width="25" height="23" toolTip="ProductionMoveUp" upSkin="{gAssetManager.GetClass('ArrowUp')}" downSkin="{gAssetManager.GetClass('ArrowUpHighlight')}" overSkin="{gAssetManager.GetClass('ArrowUpHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowUpDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\OrderItemRenderer.mxml(238): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnUp" width="25" height="23" toolTip="ProductionMoveUp" upSkin="{gAssetManager.GetClass('ArrowUp')}" downSkin="{gAssetManager.GetClass('ArrowUpHighlight')}" overSkin="{gAssetManager.GetClass('ArrowUpHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowUpDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\OrderItemRenderer.mxml(239): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnDown" width="25" height="23" toolTip="ProductionMoveDown" upSkin="{gAssetManager.GetClass('ArrowDown')}" downSkin="{gAssetManager.GetClass('ArrowDownHighlight')}" overSkin="{gAssetManager.GetClass('ArrowDownHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowDownDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\OrderItemRenderer.mxml(239): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnDown" width="25" height="23" toolTip="ProductionMoveDown" upSkin="{gAssetManager.GetClass('ArrowDown')}" downSkin="{gAssetManager.GetClass('ArrowDownHighlight')}" overSkin="{gAssetManager.GetClass('ArrowDownHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowDownDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\OrderItemRenderer.mxml(239): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnDown" width="25" height="23" toolTip="ProductionMoveDown" upSkin="{gAssetManager.GetClass('ArrowDown')}" downSkin="{gAssetManager.GetClass('ArrowDownHighlight')}" overSkin="{gAssetManager.GetClass('ArrowDownHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowDownDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\OrderItemRenderer.mxml(239): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnDown" width="25" height="23" toolTip="ProductionMoveDown" upSkin="{gAssetManager.GetClass('ArrowDown')}" downSkin="{gAssetManager.GetClass('ArrowDownHighlight')}" overSkin="{gAssetManager.GetClass('ArrowDownHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowDownDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\OrderItemRenderer.mxml(240): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnContextMenu" width="25" height="23" toolTip="ProductionContextMenu" upSkin="{gAssetManager.GetClass('ButtonContextMenu')}" downSkin="{gAssetManager.GetClass('ButtonContextMenuHighlight')}" overSkin="{gAssetManager.GetClass('ButtonContextMenuHighlight')}" disabledSkin="{gAssetManager.GetClass('ButtonContextMenuDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\OrderItemRenderer.mxml(240): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnContextMenu" width="25" height="23" toolTip="ProductionContextMenu" upSkin="{gAssetManager.GetClass('ButtonContextMenu')}" downSkin="{gAssetManager.GetClass('ButtonContextMenuHighlight')}" overSkin="{gAssetManager.GetClass('ButtonContextMenuHighlight')}" disabledSkin="{gAssetManager.GetClass('ButtonContextMenuDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\OrderItemRenderer.mxml(240): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnContextMenu" width="25" height="23" toolTip="ProductionContextMenu" upSkin="{gAssetManager.GetClass('ButtonContextMenu')}" downSkin="{gAssetManager.GetClass('ButtonContextMenuHighlight')}" overSkin="{gAssetManager.GetClass('ButtonContextMenuHighlight')}" disabledSkin="{gAssetManager.GetClass('ButtonContextMenuDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\OrderItemRenderer.mxml(240): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnContextMenu" width="25" height="23" toolTip="ProductionContextMenu" upSkin="{gAssetManager.GetClass('ButtonContextMenu')}" downSkin="{gAssetManager.GetClass('ButtonContextMenuHighlight')}" overSkin="{gAssetManager.GetClass('ButtonContextMenuHighlight')}" disabledSkin="{gAssetManager.GetClass('ButtonContextMenuDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\OrderItemRenderer.mxml(241): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnRemove" width="25" height="23" toolTip="ProductionRemove" upSkin="{gAssetManager.GetClass('Close')}" downSkin="{gAssetManager.GetClass('CloseHighlight')}" overSkin="{gAssetManager.GetClass('CloseHighlight')}" disabledSkin="{gAssetManager.GetClass('CloseDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\OrderItemRenderer.mxml(241): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnRemove" width="25" height="23" toolTip="ProductionRemove" upSkin="{gAssetManager.GetClass('Close')}" downSkin="{gAssetManager.GetClass('CloseHighlight')}" overSkin="{gAssetManager.GetClass('CloseHighlight')}" disabledSkin="{gAssetManager.GetClass('CloseDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\OrderItemRenderer.mxml(241): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnRemove" width="25" height="23" toolTip="ProductionRemove" upSkin="{gAssetManager.GetClass('Close')}" downSkin="{gAssetManager.GetClass('CloseHighlight')}" overSkin="{gAssetManager.GetClass('CloseHighlight')}" disabledSkin="{gAssetManager.GetClass('CloseDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\OrderItemRenderer.mxml(241): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnRemove" width="25" height="23" toolTip="ProductionRemove" upSkin="{gAssetManager.GetClass('Close')}" downSkin="{gAssetManager.GetClass('CloseHighlight')}" overSkin="{gAssetManager.GetClass('CloseHighlight')}" disabledSkin="{gAssetManager.GetClass('CloseDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\PremiumAccountActivationWindow.mxml(46): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:StandardButton id="btnAcceptPremium" width="90" height="32" icon="{gAssetManager.GetClass('ButtonIconOK')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\PremiumAccountActivationWindow.mxml(48): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:StandardButton id="btnDeclinePremium" width="90" height="32" icon="{gAssetManager.GetClass('ButtonIconAbort')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\PagerControl.mxml(218): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <gui:StandardButton id="first" width="35" height="28" click="onFirst_click(event)" icon="{gAssetManager.GetClass('ArrowLeftScroll')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\PagerControl.mxml(219): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <gui:StandardButton id="previous" width="35" height="28" click="onPrevious_click(event)" icon="{gAssetManager.GetClass('ArrowLeft')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\PagerControl.mxml(221): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <gui:StandardButton id="next" width="35" height="28" click="onNext_click(event)" icon="{gAssetManager.GetClass('ArrowRight')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\PagerControl.mxml(222): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <gui:StandardButton id="last" width="35" height="28" click="onLast_click(event)" icon="{gAssetManager.GetClass('ArrowRightScroll')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MysteryBoxPanel.mxml(164): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <gui:StandardButton id="btnOK" playSound="false" width="70" height="26" horizontalCenter="0" bottom="10" icon="{gAssetManager.GetClass('ButtonIconOK')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\LoadingZonePanel.mxml(42): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <gui:StandardButton id="btnCancel" width="140" height="32" visible="false" icon="{gAssetManager.GetClass('ButtonIconAbort')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\LoadingMailPanel.mxml(42): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <gui:StandardButton id="btnCancel" width="140" height="32" visible="true" icon="{gAssetManager.GetClass('ButtonIconAbort')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\InfoBar.mxml(143): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnAddCash" width="56" height="31"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\InfoBar.mxml(143): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnAddCash" width="56" height="31"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\InfoBar.mxml(143): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnAddCash" width="56" height="31"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\InfoBar.mxml(143): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnAddCash" width="56" height="31"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\InfoBar.mxml(143): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="btnAddCash" width="56" height="31"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsListFilterSelector.mxml(53): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Canvas id="_FriendsListFilterSelector_Canvas2" width="71" height="88" top="3" backgroundImage="{gAssetManager.GetClass('FriendFilterBackground')}">
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsListButtonBar.mxml(140): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Canvas id="_FriendsListButtonBar_Canvas2" width="71" height="88" top="3" backgroundImage="{gAssetManager.GetClass('FriendFilterBackground')}">
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\Frame.mxml(429): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Image id="tickIcon" visible="false" horizontalCenter="0" verticalCenter="0" source="{gAssetManager.GetBitmap('DailyLoginPassed')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(184): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button1" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(184): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button1" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(184): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button1" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(184): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button1" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(190): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button2" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(190): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button2" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(190): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button2" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(190): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button2" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(196): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button3" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(196): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button3" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(196): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button3" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(196): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button3" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(214): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button4" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(214): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button4" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(214): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button4" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(214): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button4" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(220): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button5" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(220): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button5" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(220): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button5" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(220): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button5" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(226): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button6" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(226): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button6" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(226): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button6" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FriendsList.mxml(226): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="_FriendsList_Button6" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\BuySpecialistItemRenderer.mxml(201): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <ui:StandardButton id="btnBuy" enabled="false" width="45" right="0" top="2" bottom="2" icon="{gAssetManager.GetClass('ButtonIconPay')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\Combat3UnitBaseItemRenderer.mxml(312): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Canvas id="addUnitCanvas" percentWidth="100" percentHeight="100" visible="false" backgroundImage="{gAssetManager.GetClass('BackgroundCombat3UnitAllocationAdd')}">
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ItemRenderer\ManageArmyItemRenderer.mxml(171): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Canvas id="background" percentWidth="100" percentHeight="100"  backgroundSize="100%" backgroundImage="{gAssetManager.GetClass('BackgroundNormal')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\CombatScenarioTooltip.mxml(67): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <menu:ScenarioCircleSlot id="slot3" iconX="10" iconY="5"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\CombatScenarioTooltip.mxml(67): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <menu:ScenarioCircleSlot id="slot3" iconX="10" iconY="5"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\CombatScenarioTooltip.mxml(72): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <menu:ScenarioCircleSlot id="slot2" iconX="-3" iconY="0"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\CombatScenarioTooltip.mxml(72): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <menu:ScenarioCircleSlot id="slot2" iconX="-3" iconY="0"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\CombatScenarioTooltip.mxml(77): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <menu:ScenarioCircleSlot id="slot1" iconX="3" iconY="0"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\CombatScenarioTooltip.mxml(77): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <menu:ScenarioCircleSlot id="slot1" iconX="3" iconY="0"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\Combat30ToolTip.mxml(58): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Image id="nextArrow" x="18" visible="false" source="{gAssetManager.GetClass('Combat3FirstUnitArrow')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpWindow.mxml(80): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Image id="ornamentalTop" horizontalCenter="0" top="-53" source="{gAssetManager.GetClass('HelpOrnamentalTop')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpWindow.mxml(94): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <gui:StandardButton id="btnClose2" height="32" width="100" icon="{gAssetManager.GetClass('Close')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpWindow.mxml(97): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnHelpPreviousEnd" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpWindow.mxml(97): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnHelpPreviousEnd" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpWindow.mxml(97): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnHelpPreviousEnd" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpWindow.mxml(97): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnHelpPreviousEnd" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpWindow.mxml(102): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnHelpPrevious" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpWindow.mxml(102): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnHelpPrevious" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpWindow.mxml(102): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnHelpPrevious" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpWindow.mxml(102): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnHelpPrevious" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpWindow.mxml(108): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnHelpNext" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpWindow.mxml(108): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnHelpNext" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpWindow.mxml(108): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnHelpNext" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpWindow.mxml(108): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnHelpNext" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpWindow.mxml(113): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnHelpNextEnd" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpWindow.mxml(113): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnHelpNextEnd" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpWindow.mxml(113): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnHelpNextEnd" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpWindow.mxml(113): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnHelpNextEnd" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\WelcomeWindow.mxml(53): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <gui:StandardButton id="btnCloseWindow" height="32" bottom="8" horizontalCenter="0" icon="{gAssetManager.GetClass('Close')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpOverview.mxml(102): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Image id="_HelpOverview_Image1" horizontalCenter="0" top="-53" source="{gAssetManager.GetClass('HelpOrnamentalTop')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpOverview.mxml(124): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                    <gui:StandardButton id="btnHelpReset" height="32" width="150" icon="{gAssetManager.GetClass('BackIcon')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpOverview.mxml(125): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                    <gui:StandardButton id="btnClose2" height="32" width="100" icon="{gAssetManager.GetClass('Close')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpOverview.mxml(128): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                        <mx:Button id="btnHelpPreviousEnd" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpOverview.mxml(128): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                        <mx:Button id="btnHelpPreviousEnd" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpOverview.mxml(128): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                        <mx:Button id="btnHelpPreviousEnd" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpOverview.mxml(128): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                        <mx:Button id="btnHelpPreviousEnd" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpOverview.mxml(133): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                        <mx:Button id="btnHelpPrevious" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpOverview.mxml(133): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                        <mx:Button id="btnHelpPrevious" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpOverview.mxml(133): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                        <mx:Button id="btnHelpPrevious" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpOverview.mxml(133): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                        <mx:Button id="btnHelpPrevious" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpOverview.mxml(139): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                        <mx:Button id="btnHelpNext" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpOverview.mxml(139): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                        <mx:Button id="btnHelpNext" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpOverview.mxml(139): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                        <mx:Button id="btnHelpNext" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpOverview.mxml(139): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                        <mx:Button id="btnHelpNext" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpOverview.mxml(144): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                        <mx:Button id="btnHelpNextEnd" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpOverview.mxml(144): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                        <mx:Button id="btnHelpNextEnd" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpOverview.mxml(144): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                        <mx:Button id="btnHelpNextEnd" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\HelpOverview.mxml(144): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                        <mx:Button id="btnHelpNextEnd" width="25" height="23"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\BuildQueueExtension.mxml(123): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Canvas id="background" percentWidth="100" percentHeight="100" backgroundSize="100%" backgroundImage="{gAssetManager.GetClass('BuildQueueExtensionBar')}">
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\BuildQueueExtension.mxml(124): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <gui:StandardButton id="btnBuyTempSlot" width="65" height="25" verticalCenter="-4" horizontalCenter="0" icon="{gAssetManager.GetClass('BuyTempSlot')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\CancelActionPanel.mxml(30): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <gui:StandardButton id="cancel" width="120" height="40" horizontalCenter="0" verticalCenter="0" icon="{gAssetManager.GetClass('ButtonIconAbort')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\BuildingUpgrade.mxml(412): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                    <gui:StandardButton id="btnUpgrade" playSound="false" enabled="false" width="67" height="39" icon="{gAssetManager.GetClass('ButtonIconUpgrade')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\BuildingUpgrade.mxml(416): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                    <gui:StandardButton id="btnLink" playSound="false" width="67" height="39" icon="{gAssetManager.GetClass('StripedEgg')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\BuildingUpgrade.mxml(428): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:StandardButton id="btnInstantUpgrade" playSound="false" enabled="false" height="39" focusEnabled="false" top="5" right="3" left="3" icon="{gAssetManager.GetClass('ButtonIconUpgradeGems')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\SkillTreeWindow.mxml(138): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:StandardButton id="btnRefundPremium" enabled="false" width="105" height="28" paddingLeft="4" paddingRight="4" icon="{gAssetManager.GetClass('ButtonNormalIconHardCurrency')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\SkillTreeWindow.mxml(146): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <gui:StandardButton id="btnApplySkillpoints" width="100" height="30" icon="{gAssetManager.GetClass('ButtonIconOK')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\SkillTreeWindow.mxml(147): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <gui:StandardButton id="btnCancelSkillpoints" width="100" height="30" icon="{gAssetManager.GetClass('ButtonIconAbort')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\SkillTreeWindow.mxml(149): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <gui:StandardButton id="btnBack" top="20" right="23" width="100" height="30" icon="{gAssetManager.GetClass('LoopBackward')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\TradingPanel.mxml(479): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                    <gui:StandardButton id="btnUnlimitedLots" width="140" height="26" horizontalCenter="0" enabled="false"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\TradingPanel.mxml(483): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:StandardButton id="btnBackToWindow" width="100" height="26" horizontalCenter="0" bottom="2"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(83): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Canvas id="avatarNameCanvas" width="{getViewWidth()}" height="46"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(85): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Canvas id="_AvatarSelectionViewComponent_Canvas4" width="225" height="38" top="0" horizontalCenter="0"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(91): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Canvas id="avatarSelectionCanvas" width="{getViewWidth()}" height="145" clipContent="false"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(97): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="leftArrow" width="50" height="50"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(97): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="leftArrow" width="50" height="50"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(97): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="leftArrow" width="50" height="50"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(97): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="leftArrow" width="50" height="50"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(102): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Image id="_AvatarSelectionViewComponent_Image1" left="10" verticalCenter="0"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(105): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Canvas id="_AvatarSelectionViewComponent_Canvas8" width="60" height="60" left="77" verticalCenter="0"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(109): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:TSOImage id="mostLeftAvatarOverlay" left="-2" top="-2"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(112): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Canvas id="_AvatarSelectionViewComponent_Canvas9" width="60" height="60" left="120" verticalCenter="0"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(116): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:TSOImage id="leftAvatarOverlay" left="-2" top="-2"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(119): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Canvas id="_AvatarSelectionViewComponent_Canvas10" width="60" height="60" left="330" verticalCenter="0"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(123): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:TSOImage id="rightAvatarOverlay" left="-2" top="-2"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(126): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Canvas id="_AvatarSelectionViewComponent_Canvas11" width="60" height="60" left="405" verticalCenter="0"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(130): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:TSOImage id="mostRightAvatarOverlay" left="-2" top="-2"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(134): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="rightArrow" width="50" height="50" label="&gt;"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(134): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="rightArrow" width="50" height="50" label="&gt;"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(134): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="rightArrow" width="50" height="50" label="&gt;"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(134): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="rightArrow" width="50" height="50" label="&gt;"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(139): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Image id="_AvatarSelectionViewComponent_Image2" horizontalCenter="0" verticalCenter="0"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(142): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Canvas id="_AvatarSelectionViewComponent_Canvas13" width="132" height="134" horizontalCenter="0" verticalCenter="0"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(152): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="startButton" width="95" height="35" top="17" horizontalCenter="0" color="0"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(152): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="startButton" width="95" height="35" top="17" horizontalCenter="0" color="0"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(152): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="startButton" width="95" height="35" top="17" horizontalCenter="0" color="0"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(152): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="startButton" width="95" height="35" top="17" horizontalCenter="0" color="0"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(152): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Button id="startButton" width="95" height="35" top="17" horizontalCenter="0" color="0"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(160): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Canvas id="headerCanvas" height="189" left="-20" right="-21" top="0"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(165): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Canvas id="nameWarningCanvas" height="52" left="375"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AvatarSelectionViewComponent.mxml(169): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <mx:Image id="_AvatarSelectionViewComponent_Image3" right="2" top="12"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\Avatar.mxml(125): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <gui:TwinkleButton id="btnQuestBook" twinkle="false" width="67" height="66" right="27" top="148" upSkin="{gAssetManager.GetClass('IconQuest')}" downSkin="{gAssetManager.GetClass('IconQuestHighlight')}" overSkin="{gAssetManager.GetClass('IconQuestHighlight')}" selectedUpSkin="{gAssetManager.GetClass('IconQuestHighlight')}" selectedOverSkin="{gAssetManager.GetClass('IconQuestHighlight')}" selectedDownSkin="{gAssetManager.GetClass('IconQuestHighlight')}" disabledSkin="{gAssetManager.GetClass('IconQuest')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\Avatar.mxml(125): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <gui:TwinkleButton id="btnQuestBook" twinkle="false" width="67" height="66" right="27" top="148" upSkin="{gAssetManager.GetClass('IconQuest')}" downSkin="{gAssetManager.GetClass('IconQuestHighlight')}" overSkin="{gAssetManager.GetClass('IconQuestHighlight')}" selectedUpSkin="{gAssetManager.GetClass('IconQuestHighlight')}" selectedOverSkin="{gAssetManager.GetClass('IconQuestHighlight')}" selectedDownSkin="{gAssetManager.GetClass('IconQuestHighlight')}" disabledSkin="{gAssetManager.GetClass('IconQuest')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\Avatar.mxml(125): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <gui:TwinkleButton id="btnQuestBook" twinkle="false" width="67" height="66" right="27" top="148" upSkin="{gAssetManager.GetClass('IconQuest')}" downSkin="{gAssetManager.GetClass('IconQuestHighlight')}" overSkin="{gAssetManager.GetClass('IconQuestHighlight')}" selectedUpSkin="{gAssetManager.GetClass('IconQuestHighlight')}" selectedOverSkin="{gAssetManager.GetClass('IconQuestHighlight')}" selectedDownSkin="{gAssetManager.GetClass('IconQuestHighlight')}" disabledSkin="{gAssetManager.GetClass('IconQuest')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\Avatar.mxml(125): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <gui:TwinkleButton id="btnQuestBook" twinkle="false" width="67" height="66" right="27" top="148" upSkin="{gAssetManager.GetClass('IconQuest')}" downSkin="{gAssetManager.GetClass('IconQuestHighlight')}" overSkin="{gAssetManager.GetClass('IconQuestHighlight')}" selectedUpSkin="{gAssetManager.GetClass('IconQuestHighlight')}" selectedOverSkin="{gAssetManager.GetClass('IconQuestHighlight')}" selectedDownSkin="{gAssetManager.GetClass('IconQuestHighlight')}" disabledSkin="{gAssetManager.GetClass('IconQuest')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\Avatar.mxml(125): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <gui:TwinkleButton id="btnQuestBook" twinkle="false" width="67" height="66" right="27" top="148" upSkin="{gAssetManager.GetClass('IconQuest')}" downSkin="{gAssetManager.GetClass('IconQuestHighlight')}" overSkin="{gAssetManager.GetClass('IconQuestHighlight')}" selectedUpSkin="{gAssetManager.GetClass('IconQuestHighlight')}" selectedOverSkin="{gAssetManager.GetClass('IconQuestHighlight')}" selectedDownSkin="{gAssetManager.GetClass('IconQuestHighlight')}" disabledSkin="{gAssetManager.GetClass('IconQuest')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\Avatar.mxml(125): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <gui:TwinkleButton id="btnQuestBook" twinkle="false" width="67" height="66" right="27" top="148" upSkin="{gAssetManager.GetClass('IconQuest')}" downSkin="{gAssetManager.GetClass('IconQuestHighlight')}" overSkin="{gAssetManager.GetClass('IconQuestHighlight')}" selectedUpSkin="{gAssetManager.GetClass('IconQuestHighlight')}" selectedOverSkin="{gAssetManager.GetClass('IconQuestHighlight')}" selectedDownSkin="{gAssetManager.GetClass('IconQuestHighlight')}" disabledSkin="{gAssetManager.GetClass('IconQuest')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\Avatar.mxml(125): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <gui:TwinkleButton id="btnQuestBook" twinkle="false" width="67" height="66" right="27" top="148" upSkin="{gAssetManager.GetClass('IconQuest')}" downSkin="{gAssetManager.GetClass('IconQuestHighlight')}" overSkin="{gAssetManager.GetClass('IconQuestHighlight')}" selectedUpSkin="{gAssetManager.GetClass('IconQuestHighlight')}" selectedOverSkin="{gAssetManager.GetClass('IconQuestHighlight')}" selectedDownSkin="{gAssetManager.GetClass('IconQuestHighlight')}" disabledSkin="{gAssetManager.GetClass('IconQuest')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MinimalInfoPanel.mxml(63): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                    <gui:StandardButton id="btnKnockDown" enabled="false" playSound="false"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MoveBuildingPanel.mxml(74): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                    <gui:StandardButton id="btnGemMove" height="27" width="150" horizontalCenter="0" verticalCenter="-2" icon="{gAssetManager.GetClass('IconMailTypeHardCurrency')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MoveBuildingPanel.mxml(77): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <gui:StandardButton id="btnCancel" height="27" width="150" horizontalCenter="0" bottom="5" icon="{gAssetManager.GetClass('ButtonIconAbort')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\GuildBankEnlargeTabPanel.mxml(87): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                    <gui:StandardButton id="btnBuyTabGem" height="27" width="150" horizontalCenter="0" verticalCenter="-2" icon="{gAssetManager.GetClass('IconMailTypeHardCurrency')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\GuildBankEnlargeTabPanel.mxml(90): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <gui:StandardButton id="btnCancel" height="27" width="150" horizontalCenter="0" bottom="5" icon="{gAssetManager.GetClass('ButtonIconAbort')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\GuildBankTransactionHistory.mxml(147): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:StandardButton id="btnCancel" width="120" height="26" icon="{gAssetManager.GetClass('LoopBackward')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\GuildTransferResourcePanel.mxml(109): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:StandardButton id="btnOK" width="120" height="26" enabled="false" icon="{gAssetManager.GetClass('ButtonIconOK')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\GuildTransferResourcePanel.mxml(110): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:StandardButton id="btnCancel" width="120" height="26" icon="{gAssetManager.GetClass('ButtonIconAbort')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FoundGuildPanel.mxml(53): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnBannerLeft" left="10" verticalCenter="-20" width="25" height="23" upSkin="{gAssetManager.GetClass('ArrowLeft')}" overSkin="{gAssetManager.GetClass('ArrowLeftHighlight')}" downSkin="{gAssetManager.GetClass('ArrowLeftHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowLeftDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FoundGuildPanel.mxml(53): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnBannerLeft" left="10" verticalCenter="-20" width="25" height="23" upSkin="{gAssetManager.GetClass('ArrowLeft')}" overSkin="{gAssetManager.GetClass('ArrowLeftHighlight')}" downSkin="{gAssetManager.GetClass('ArrowLeftHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowLeftDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FoundGuildPanel.mxml(53): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnBannerLeft" left="10" verticalCenter="-20" width="25" height="23" upSkin="{gAssetManager.GetClass('ArrowLeft')}" overSkin="{gAssetManager.GetClass('ArrowLeftHighlight')}" downSkin="{gAssetManager.GetClass('ArrowLeftHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowLeftDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FoundGuildPanel.mxml(53): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnBannerLeft" left="10" verticalCenter="-20" width="25" height="23" upSkin="{gAssetManager.GetClass('ArrowLeft')}" overSkin="{gAssetManager.GetClass('ArrowLeftHighlight')}" downSkin="{gAssetManager.GetClass('ArrowLeftHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowLeftDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FoundGuildPanel.mxml(54): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnBannerRight" right="10" verticalCenter="-20" width="25" height="23" upSkin="{gAssetManager.GetClass('ArrowRight')}" overSkin="{gAssetManager.GetClass('ArrowRightHighlight')}" downSkin="{gAssetManager.GetClass('ArrowRightHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowRightDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FoundGuildPanel.mxml(54): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnBannerRight" right="10" verticalCenter="-20" width="25" height="23" upSkin="{gAssetManager.GetClass('ArrowRight')}" overSkin="{gAssetManager.GetClass('ArrowRightHighlight')}" downSkin="{gAssetManager.GetClass('ArrowRightHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowRightDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FoundGuildPanel.mxml(54): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnBannerRight" right="10" verticalCenter="-20" width="25" height="23" upSkin="{gAssetManager.GetClass('ArrowRight')}" overSkin="{gAssetManager.GetClass('ArrowRightHighlight')}" downSkin="{gAssetManager.GetClass('ArrowRightHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowRightDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\FoundGuildPanel.mxml(54): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Button id="btnBannerRight" right="10" verticalCenter="-20" width="25" height="23" upSkin="{gAssetManager.GetClass('ArrowRight')}" overSkin="{gAssetManager.GetClass('ArrowRightHighlight')}" downSkin="{gAssetManager.GetClass('ArrowRightHighlight')}" disabledSkin="{gAssetManager.GetClass('ArrowRightDisabled')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\GuildBankBuyTabPanel.mxml(89): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                    <gui:StandardButton id="btnBuyTabGem" height="27" width="150" horizontalCenter="0" verticalCenter="-2" icon="{gAssetManager.GetClass('IconMailTypeHardCurrency')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\GuildBankBuyTabPanel.mxml(92): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <gui:StandardButton id="btnCancel" height="27" width="150" horizontalCenter="0" bottom="5" icon="{gAssetManager.GetClass('ButtonIconAbort')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\GuildPayResourcePanel.mxml(70): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:StandardButton id="btnOK" enabled="false" width="120" height="26" icon="{gAssetManager.GetClass('ButtonIconOK')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\GuildPayResourcePanel.mxml(71): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:StandardButton id="btnCancel" width="120" height="26" icon="{gAssetManager.GetClass('ButtonIconAbort')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ConstructionInfoPanel.mxml(48): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                    <gui:StandardButton id="btnInstant" horizontalCenter="0" top="37" icon="{gAssetManager.GetClass('ButtonIconInstant')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ConstructionInfoPanel.mxml(54): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                    <gui:StandardButton id="btnKnockDown" horizontalCenter="0" verticalCenter="0" icon="{gAssetManager.GetClass('ButtonIconBomb')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\DeleteBuffResourcePanel.mxml(73): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:StandardButton id="btnApply" width="120" height="26" icon="{gAssetManager.GetClass('ButtonIconOK')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\DeleteBuffResourcePanel.mxml(74): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:StandardButton id="btnCancel" width="120" height="26" icon="{gAssetManager.GetClass('ButtonIconAbort')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\DonateResourcePanel.mxml(61): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:StandardButton id="btnDonate" width="120" height="26" icon="{gAssetManager.GetClass('ButtonIconOK')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\DonateResourcePanel.mxml(62): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:StandardButton id="btnCancel" width="120" height="26" icon="{gAssetManager.GetClass('ButtonIconAbort')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ApplyBuffResourcePanel.mxml(68): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:StandardButton id="btnApply" width="120" height="26" icon="{gAssetManager.GetClass('ButtonIconOK')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\ApplyBuffResourcePanel.mxml(69): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:StandardButton id="btnCancel" width="120" height="26" icon="{gAssetManager.GetClass('ButtonIconAbort')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AdventurePanel.mxml(133): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <gui:StandardButton id="btnStart" width="150" height="32" icon="{gAssetManager.GetClass('ButtonIconOK')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AdventurePanel.mxml(134): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <gui:StandardButton id="btnCancel" width="150" height="32" icon="{gAssetManager.GetClass('ButtonIconAbort')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AdventurePanel.mxml(137): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <gui:StandardButton id="btnOK" width="70" height="32" icon="{gAssetManager.GetClass('ButtonIconOK')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MailWindow.mxml(707): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                        <gui:StandardButton id="btnNewMail" icon="{gAssetManager.GetClass('IconMailTypeMail')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MailWindow.mxml(708): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                        <gui:StandardButton id="btnContextMenu" icon="{gAssetManager.GetClass('IconMailContextMenuButton')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MailWindow.mxml(709): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                        <gui:StandardButton id="btnBlockList" icon="{gAssetManager.GetClass('IconBlockedContextMenuButton')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MailWindow.mxml(710): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                        <gui:StandardButton id="btnCollectOrDelete" icon="{gAssetManager.GetClass('StarMenuTabIconMisc')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MailWindow.mxml(760): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                                    <gui:StandardButton id="btnFriendAccept" width="70" height="32" icon="{gAssetManager.GetClass('ButtonIconOK')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MailWindow.mxml(761): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                                    <gui:StandardButton id="btnFriendDecline" width="70" height="32" icon="{gAssetManager.GetClass('ButtonIconAbort')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MailWindow.mxml(784): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                                            <gui:StandardButton id="btnAdventureInviteAccept" width="70" height="32" icon="{gAssetManager.GetClass('ButtonIconOK')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MailWindow.mxml(785): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                                            <gui:StandardButton id="btnAdventureInviteDecline" width="70" height="32" icon="{gAssetManager.GetClass('ButtonIconAbort')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MailWindow.mxml(805): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                                                <gui:StandardButton id="btnAcceptLoot" width="90" height="32" enabled="false" icon="{gAssetManager.GetClass('ButtonIconAcceptLoot')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MailWindow.mxml(806): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                                                <gui:StandardButton id="btnClaimLoot" width="90" height="32" icon="{gAssetManager.GetClass('ButtonIconClaimLoot')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MailWindow.mxml(829): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                                            <gui:StandardButton id="btnAcceptAdvLoot" width="90" height="32" enabled="false" icon="{gAssetManager.GetClass('ButtonIconAcceptLoot')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MailWindow.mxml(830): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                                            <gui:StandardButton id="btnClaimAdvLoot" width="90" height="32" icon="{gAssetManager.GetClass('ButtonIconClaimLoot')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MailWindow.mxml(854): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                                    <gui:StandardButton id="btnTradeAccept" width="70" height="32" enabled="false" icon="{gAssetManager.GetClass('ButtonIconOK')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MailWindow.mxml(855): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                                    <gui:StandardButton id="btnTradeDecline" width="70" height="32" icon="{gAssetManager.GetClass('ButtonIconAbort')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MailWindow.mxml(865): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                                    <gui:StandardButton id="btnTradeComplete" height="32" minWidth="70" icon="{gAssetManager.GetClass('ButtonIconOK')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MailWindow.mxml(883): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                                    <gui:StandardButton id="btnGuildRequestAccept" width="70" height="32" icon="{gAssetManager.GetClass('ButtonIconOK')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MailWindow.mxml(884): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                                    <gui:StandardButton id="btnGuildRequestDecline" width="70" height="32" icon="{gAssetManager.GetClass('ButtonIconAbort')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MailWindow.mxml(895): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                                    <gui:StandardButton id="btnGuildSuccessionRequestAccept" width="70" height="32" icon="{gAssetManager.GetClass('ButtonIconOK')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MailWindow.mxml(896): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                                    <gui:StandardButton id="btnGuildSuccessionRequestDecline" width="70" height="32" icon="{gAssetManager.GetClass('ButtonIconAbort')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MailWindow.mxml(938): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                        <gui:StandardButton id="btnApply" width="70" height="32" enabled="false" icon="{gAssetManager.GetClass('ButtonIconOK')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MailWindow.mxml(939): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                        <gui:StandardButton id="btnCancelApply" width="70" height="32" icon="{gAssetManager.GetClass('ButtonIconAbort')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MailWindow.mxml(947): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                    <gui:StandardButton id="btnSend" width="150" height="30" enabled="false" icon="{gAssetManager.GetClass('ButtonIconOK')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\MailWindow.mxml(948): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                    <gui:StandardButton id="btnCancelWrite" width="150" height="30" icon="{gAssetManager.GetClass('LoopBackward')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AchievementPanelViewComponent.mxml(50): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                    <mx:Canvas id="detailViewHeaderContainer" width="560" height="71" clipContent="false" top="0"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AddFriendsPanel.mxml(41): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:StandardButton id="btnOK" width="70" height="32" icon="{gAssetManager.GetClass('ButtonIconOK')}" />
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\AddFriendsPanel.mxml(42): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:StandardButton id="btnCancel" width="70" height="32" icon="{gAssetManager.GetClass('ButtonIconAbort')}" />
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\quests\view\ui\itemrenderer\QuestListGroupItemRenderer.mxml(360): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Canvas id="details" top="26" left="1" right="3" bottom="0" backgroundSize="100%" backgroundImage="{gAssetManager.GetClass('QuestItemBg')}">
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\contentgenerator\view\ui\panel\ContentGeneratorRewardPanel.mxml(54): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <gui:TSOImage id="leftButtonDeco" width="49" height="42" source="{gAssetManager.GetClass('ContentGeneratorButtonDecoLeft')}" />
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\contentgenerator\view\ui\panel\ContentGeneratorRewardPanel.mxml(58): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <gui:TSOImage id="rightButtonDeco" width="49" height="42" source="{gAssetManager.GetClass('ContentGeneratorButtonDecoRight')}" />
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\quests\view\ui\panel\QuestBook.mxml(147): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Canvas id="questWonBg" left="-9" right="-9" top="-3" bottom="-1" backgroundSize="100%" visible="false"
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\quests\view\ui\panel\QuestBook.mxml(185): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                    <gui:StandardButton id="btnCancelExpedition" left="123" verticalCenter="39" width="165" visible="false"
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\quests\view\ui\panel\QuestBook.mxml(187): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                    <gui:StandardButton id="btnCancelAdventure" left="123" verticalCenter="37" width="165"
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\quests\view\ui\panel\QuestBook.mxml(189): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                    <gui:StandardButton id="btnLeaveAdventure" left="123" verticalCenter="37" width="165"
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\quests\view\ui\panel\QuestBook.mxml(193): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                    <gui:StandardButton id="btnInstantFinish" height="32"
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\quests\view\ui\panel\QuestBook.mxml(195): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                    <gui:StandardButton id="btnPayQuest" height="32" width="150"
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\quests\view\ui\panel\QuestBook.mxml(197): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                    <gui:StandardButton id="btnCloseQuest" height="32" width="150"
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\quests\view\ui\panel\QuestBook.mxml(199): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                    <gui:StandardButton id="btnCloseFailedQuest" height="32" width="150"
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\quests\view\ui\panel\QuestBook.mxml(201): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                    <gui:StandardButton id="btnCloseBook" height="32" width="100"
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\quests\view\ui\panel\QuestBook.mxml(204): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Image id="effects" width="26" height="25" bottom="-38" right="43"
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\quests\view\ui\panel\QuestBook.mxml(206): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <mx:Image id="questionmark" width="26" height="25" bottom="-38" right="13"
+
+C:\OSPanel\home\tso_client_swf\src\GUI\Components\LevelUpWindow.mxml(77): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <gui:StandardButton id="btnCloseQuest" width="100" height="32" bottom="-2" horizontalCenter="0" icon="{gAssetManager.GetClass('ButtonIconOK')}" />
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\contentgenerator\view\ui\itemrenderer\ContentGeneratorEffectVOItemRenderer.mxml(362): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+    <mx:Image id="failedIndicator" visible="false" source="{gAssetManager.GetBitmap('DailyLoginFailed')}" />
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\contentgenerator\view\ui\panel\ContentGeneratorPanel.mxml(264): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:TSOImage id="crystalResourceIcon" source="{gAssetManager.GetResourceIcon('Crystal')}" />
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\contentgenerator\view\ui\panel\ContentGeneratorPanel.mxml(266): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+                <gui:TSOImage id="gemResourceIcon" source="{gAssetManager.GetResourceIcon('HardCurrency')}" />
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\contentgenerator\view\ui\panel\ContentGeneratorPanel.mxml(269): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="btnAddCash" right="40" top="4" width="56" height="31"
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\contentgenerator\view\ui\panel\ContentGeneratorPanel.mxml(269): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="btnAddCash" right="40" top="4" width="56" height="31"
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\contentgenerator\view\ui\panel\ContentGeneratorPanel.mxml(269): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="btnAddCash" right="40" top="4" width="56" height="31"
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\contentgenerator\view\ui\panel\ContentGeneratorPanel.mxml(269): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="btnAddCash" right="40" top="4" width="56" height="31"
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\contentgenerator\view\ui\panel\ContentGeneratorPanel.mxml(269): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+            <mx:Button id="btnAddCash" right="40" top="4" width="56" height="31"
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\contentgenerator\view\ui\panel\ContentGeneratorPanel.mxml(324): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <gui:TSOImage id="crystalSpinnerImage" top="39" left="89" source="{gAssetManager.GetResourceIcon('Crystal')}" />
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\contentgenerator\view\ui\panel\ContentGeneratorPanel.mxml(326): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <gui:TSOImage id="gemSpinnerImage" top="75" left="89" source="{gAssetManager.GetResourceIcon('HardCurrency')}" />
+
+C:\OSPanel\home\tso_client_swf\src\com\bluebyte\tso\contentgenerator\view\ui\panel\ContentGeneratorPanel.mxml(328): Warning: Data binding will not be able to detect assignments to "gAssetManager".
+
+        <gui:TSOImage id="spinButton" left="232" top="26" width="88" height="88" source="{gAssetManager.GetClass('congen_button')}" />
+
+C:\OSPanel\home\tso_client_swf\client.swf (14845058 bytes)
